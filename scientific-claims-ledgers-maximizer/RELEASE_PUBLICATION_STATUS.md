@@ -1,11 +1,31 @@
 # Release publication status
 
-- Source archive: `scientific-claims-ledgers-maximizer_full_release_v2.zip`
-- Source archive size: 2,466,060 bytes
-- Archive entries: 26
-- Grand Cross-Run Merkle Root: `c3d609e5e725da23e5a30805546468dd17f384b1084d755c67b8aef76f0d073b`
-- Branch: `scientific-claims-ledgers-maximizer`
+- **Source archive:** `scientific-claims-ledgers-maximizer_full_release_v2.zip`
+- **Source archive size:** 2,466,060 bytes
+- **Source archive SHA-256:** `d335b7237bd2624cedf8318198a10decb40422bb7777e7bb96d7816e1b0afbc6`
+- **Archive entries:** 26 (19 non-ZIP files and 7 nested frozen-backup ZIP files)
+- **Grand Cross-Run Merkle Root:** `c3d609e5e725da23e5a30805546468dd17f384b1084d755c67b8aef76f0d073b`
+- **Public repository:** `zonedeth5/AI_workspace_meta`
+- **Branch:** `scientific-claims-ledgers-maximizer`
 
-The source archive was inspected locally. The GitHub connector used for this publication can create Git blobs from text or base64 supplied as request content, but it does not expose a direct binary-file upload or release-asset upload action. Accordingly, this branch currently contains the human-readable release index and overview only; the original ZIP and its seven embedded frozen-backup ZIP files have **not** been uploaded. No claim is made that the archive is fully published.
+## Published and verified
 
-To complete the binary upload, use GitHub's web UI or Git LFS / GitHub Releases to upload the original ZIP without modifying it, then verify the uploaded asset against its local SHA-256 digest.
+All 19 non-ZIP files from the source archive are present under `scientific-claims-ledgers-maximizer/` on the branch. The 18 files enumerated in `SHA256SUMS.txt` were fetched back from GitHub and their SHA-256 digests matched the source checksum manifest. This includes the README, master index, both publishing scripts, seven run summaries, and seven frozen snapshot manifests.
+
+## Not yet published
+
+The seven nested frozen-backup ZIP files remain absent from the GitHub branch:
+
+| Run | File | Bytes | SHA-256 |
+| --- | --- | ---: | --- |
+| 01 | `frozen_backup_run_01_phfrl_v1_v2_precheckpoints.zip` | 473,100 | `f17dc87aad40b2fedf87cd484aaf7ace4cf39f1111115477de7bf842d6c21c56` |
+| 02 | `frozen_backup_run_02_phfrl_v5_lean4_solidstate.zip` | 27,646 | `51548f3372464f38cea967d409c799c4462e951f3f2c63a55162d9bd2d7fbe9a` |
+| 03 | `frozen_backup_run_03_omni_synth_track_a_parent.zip` | 7,425 | `7755b5f0ed520f89f1f2ee2da754a3903ff6f82a71903f9adde665175d70746a` |
+| 04 | `frozen_backup_run_04_omni_synth_track_b_fork.zip` | 18,528 | `5c34f8f7a162b052f3c862e534d6e2f2332278129869930730b98a9960448f62` |
+| 05 | `frozen_backup_run_05_omni_synth_track_c_backend_fork.zip` | 2,051,543 | `5a83bb81f417ba07e1b446fecc51e9be7f01f0e666ce3075d62e260382ae7937` |
+| 06 | `frozen_backup_run_06_phfrl_v6_kickmix_and_successor.zip` | 33,364 | `0d48b9450ef22383a33a2721e7a08ae05d0a068fc4baffc24f3674e3e3f0c269` |
+| 07 | `frozen_backup_run_07_auxiliary_ledgers_and_ingestion.zip` | 9,950 | `977eebdba0fca136dedbcb9925d697068158bfa69c5ed80a0f7ab9b50b996682` |
+
+The connected GitHub actions available in this session support text-file and Git-object creation, but do not provide a binary-file or release-asset upload operation. Therefore the seven ZIPs have not been transferred. The original outer ZIP was intentionally not added to the repository, as requested.
+
+**Current publication count:** 19 of 26 source archive entries published. The seven embedded ZIP backups are the remaining work. No claim of a complete archive publication is made until they are uploaded and their SHA-256 digests are verified.
