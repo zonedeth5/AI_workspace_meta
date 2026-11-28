@@ -58,7 +58,7 @@ Write-Host "All SHA-256 checksums verified."
 ```
 
 ### Inspect a Frozen Snapshot Manifest
-Each `frozen_snapshot_manifest.json` records:
+Each run's `frozen_snapshot_manifest.json` records:
 - `run_merkle_root`: Deterministic SHA-256 root over all archived entries.
 - `frozen_backup_sha256`: Checksum of the accompanying `.zip` backup.
 - `read_only_sources`: Verbatim Google Drive folder/file IDs and URLs.
@@ -67,10 +67,12 @@ Each `frozen_snapshot_manifest.json` records:
 
 ## 4. How to Fork or Run a New Non-Destructive Cycle
 
+If you want to extend this ledger system on your own claims or fork an existing track:
+
 1. **Keep Upstream Tracks Read-Only**: Never edit or overwrite historical `Part_N` ledgers or `frozen_snapshot_manifest_turnN.json` files. Always create a new track directory or `Part_(N+1)` file.
 2. **Hydrate & Chain**: Load the previous turn's `frozen_snapshot_manifest_turnN.json` and pass its `canonical_digest` and `cumulative_chain_merkle_root` into your next turn's manifest.
 3. **Run the 3-Pass Audit**: For every new batch of 3 claims, execute a deterministic Python/NumPy script that tests both the positive proposition and an explicit red-team falsification boundary, then assert Kahn acyclicity over the Dual-DAG bridge graph.
-4. **Seal with `Yaml_persistence_footer`**: End every generated Markdown ledger and turn report with the standardized footer, partitioning upgrades into three mutually exclusive fields:
+4. **Seal with `Yaml_persistence_footer`**: End every generated Markdown ledger and turn report with the standardized `Yaml_persistence_footer`, partitioning upgrades into three mutually exclusive fields:
    - `verified_upgrades_on_fact`
    - `simulated_upgrades_with_observed_effects`
    - `policy_or_other_upgrades`
