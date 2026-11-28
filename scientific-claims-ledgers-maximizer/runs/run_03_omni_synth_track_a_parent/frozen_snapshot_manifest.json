@@ -1,0 +1,31 @@
+{
+  "run_id": "run_03_omni_synth_track_a_parent",
+  "title": "Run 03 — Master Claim Ledger Omni-Synthesis Parent (Track A)",
+  "track": "OMNI-SYNTH-TRACK-A",
+  "generated_at_utc": "2026-11-28T16:42:56Z",
+  "read_only_sources": [
+    {
+      "name": "Master_Claim_Ledger_Omni_Synthesis_Project_2026_11_04",
+      "id": "13fJtNi9Yf0SOYcsH6YKhwfP1HglxaV0Z",
+      "url": "https://drive.google.com/drive/folders/13fJtNi9Yf0SOYcsH6YKhwfP1HglxaV0Z"
+    }
+  ],
+  "archived_file_count": 2,
+  "frozen_backup_zip": "frozen_backup_run_03_phfrl_v1_v2_precheckpoints.zip",
+  "frozen_backup_bytes": 7425,
+  "frozen_backup_sha256": "7755b5f0ed520f89f1f2ee2da754a3903ff6f82a71903f9adde665175d70746a",
+  "run_merkle_root": "dee08b8cc564112026f13822664802cfead549ea58d679b8fd3a7a3a9e4c13eb",
+  "files_sample": [
+    {
+      "arcname": "run03_Master_Claim_Ledger_Part_254_Claims_18996_to_18998.md",
+      "bytes": 8216,
+      "sha256": "c5d4cb097a44a56ed44fc881d7e40e75f2c4da883bd3cdcf9a914bf243657bdb"
+    },
+    {
+      "arcname": "run03_Turn_History_and_10Pct_Adaptation_Log_Part_131_Turn_131.md",
+      "bytes": 5787,
+      "sha256": "9139e9849b5ad73b00f1543eed073ecf2c5277310e529fe454e3dfa6f98833aa"
+    }
+  ],
+  "anchor_chain": "# ⟦Q7R∷AXIOM∷41N⟧ / ⟦SUSY_ANCHOR::Ω_7749_Ξ_PHFRL_ZYGOTE⟧"
+}
