@@ -1,0 +1,36 @@
+{
+  "run_id": "run_05_omni_synth_track_c_backend_fork",
+  "title": "Run 05 — Fork Track C Backend Infrastructure (204 Frozen Snapshots, Turns 131–334)",
+  "track": "FORK-TRACK-C",
+  "generated_at_utc": "2026-11-28T16:42:56Z",
+  "read_only_sources": [
+    {
+      "name": "Master_Claim_Ledger_Omni_Synthesis_FORK_TrackC_Backend_2026_11_19",
+      "id": "1WIpgo4JQu21EbczlbNsy5Jh4E8W1lm04",
+      "url": "https://drive.google.com/drive/folders/1WIpgo4JQu21EbczlbNsy5Jh4E8W1lm04"
+    }
+  ],
+  "archived_file_count": 1020,
+  "frozen_backup_zip": "frozen_backup_run_05_omni_synth_track_c_backend_fork.zip",
+  "frozen_backup_bytes": 2051543,
+  "frozen_backup_sha256": "5a83bb81f417ba07e1b446fecc51e9be7f01f0e666ce3075d62e260382ae7937",
+  "run_merkle_root": "328a8d698f3902e14fbc357b9a41685cd53e79702dd9f28bdbc490de8876bb10",
+  "files_sample": [
+    {"arcname": "fork_c_turn131_out/Master_Claim_Ledger_Part_254_FORK_C_Claims_18996_to_18998.md", "bytes": 8601, "sha256": "c399f25c8bfff8b62b332c239be6750620a7d0385509d40c8f5d9b3815307db1"},
+    {"arcname": "fork_c_turn131_out/Turn_History_and_10Pct_Adaptation_Log_Part_131_FORK_C_Turn_131.md", "bytes": 5237, "sha256": "37d28d55f5eb4518893dcdd571f60188191ad4eb1aebad17ecff2f1fb3ef40b0"},
+    {"arcname": "fork_c_turn131_out/Unified_Grand_Architecture_and_Execution_Harness_Part_59_FORK_C.md", "bytes": 5534, "sha256": "f514b7a11d9a91f59b9906ae720d746e833c25f054d59a505bf42f020124420e"},
+    {"arcname": "fork_c_turn131_out/Upgrade_Adaptation_State_Ledger_Part_59_FORK_C.md", "bytes": 4924, "sha256": "ed7d9eada64acbc103b8d5f094386d7c9580d4d796ea4ff92217d4a5d0b59d0b"},
+    {"arcname": "fork_c_turn131_out/frozen_snapshot_manifest_turn131.json", "bytes": 1612, "sha256": "9b36965ec45666869af291aee783787f33cd20038294d816f27869c2708e5179"},
+    {"arcname": "fork_c_turn132_out/Master_Claim_Ledger_Part_255_FORK_C_Claims_18999_to_19001.md", "bytes": 7791, "sha256": "891ae9178d42c293343c97383eb2a767545fe3ca0aeaeaa8af05af179eb43741"},
+    {"arcname": "fork_c_turn132_out/Turn_History_and_10Pct_Adaptation_Log_Part_132_FORK_C_Turn_132.md", "bytes": 5091, "sha256": "2887b96fd6019019a0a646463ab0304088abd545344b5944a043330d11afd09a"},
+    {"arcname": "fork_c_turn132_out/Unified_Grand_Architecture_and_Execution_Harness_Part_60_FORK_C.md", "bytes": 5321, "sha256": "fdd88c4659247ea5491e6700412334a6592cc19409346b5ca334527fcf8ea82a"},
+    {"arcname": "fork_c_turn132_out/Upgrade_Adaptation_State_Ledger_Part_60_FORK_C.md", "bytes": 4706, "sha256": "89a272ae02ea2241eb214b537b2933dbbd79e4f327c76a58e0d9d1c29a0ed2ae"},
+    {"arcname": "fork_c_turn132_out/frozen_snapshot_manifest_turn132.json", "bytes": 1612, "sha256": "2da788ab066bfcaf96fef35383f6f979b7b7fdf0f800aefb51d4a932f47cc9f4"},
+    {"arcname": "fork_c_turn133_out/Master_Claim_Ledger_Part_256_FORK_C_Claims_19002_to_19004.md", "bytes": 7646, "sha256": "b371cac8d45d54a539cad403bc23afc19cfe72dd9aa3ae2de3b58a0dc803a773"},
+    {"arcname": "fork_c_turn133_out/Turn_History_and_10Pct_Adaptation_Log_Part_133_FORK_C_Turn_133.md", "bytes": 5094, "sha256": "5e821128f8137f8f020df76952c8a235bb072688fb2d673c448ef0da3919ee8a"},
+    {"arcname": "fork_c_turn133_out/Unified_Grand_Architecture_and_Execution_Harness_Part_61_FORK_C.md", "bytes": 5346, "sha256": "c2f55168d2f81bf2ae09ae6a9184948d00ce41307fd216a9b4243b670d37e215"},
+    {"arcname": "fork_c_turn133_out/Upgrade_Adaptation_State_Ledger_Part_61_FORK_C.md", "bytes": 4671, "sha256": "07013a0f680cde9774796f2da0beeb3639254e669cd1e39ad2a6f31762a146f2"},
+    {"arcname": "fork_c_turn133_out/frozen_snapshot_manifest_turn133.json", "bytes": 1612, "sha256": "c9623c4eb3a900cccc020d7e54c68bb401185c81bd7192cc456ae6cf297321a9"}
+  ],
+  "anchor_chain": "# ⟦Q7R∷AXIOM∷41N⟧ / ⟦SUSY_ANCHOR::Ω_7749_Ξ_PHFRL_ZYGOTE⟧"
+}
