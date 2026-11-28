@@ -1,0 +1,46 @@
+{
+  "run_id": "run_04_omni_synth_track_b_fork",
+  "title": "Run 04 \u2014 Master Claim Ledger Fork Track B & PSUDA Checkpoints",
+  "track": "FORK-TRACK-B-PSUDA",
+  "generated_at_utc": "2026-11-28T16:42:56Z",
+  "read_only_sources": [
+    {
+      "name": "Master_Claim_Ledger_Omni_Synthesis_FORK_TrackB_2026_11_19",
+      "id": "1261c5YcbjihTGp1dYGh9YgG0kSg9slsk",
+      "url": "https://drive.google.com/drive/folders/1261c5YcbjihTGp1dYGh9YgG0kSg9slsk"
+    },
+    {
+      "name": "PSUDA Workspace - AI_workspace",
+      "id": "1NrMRNoQ6UEqV9DhcGwli5Ne1eHw18mmH",
+      "url": "https://drive.google.com/drive/folders/1NrMRNoQ6UEqV9DhcGwli5Ne1eHw18mmH"
+    }
+  ],
+  "archived_file_count": 4,
+  "frozen_backup_zip": "frozen_backup_run_04_omni_synth_track_b_fork.zip",
+  "frozen_backup_bytes": 18528,
+  "frozen_backup_sha256": "5c34f8f7a162b052f3c862e534d6e2f2332278129869930730b98a9960448f62",
+  "run_merkle_root": "df4da9aee5a97f6b3b21851286b81e3c72fbb64117d5fc57a3f340639cf06147",
+  "files_sample": [
+    {
+      "arcname": "run04_Master_Claim_Ledger_Part_253_FORK_Claims_18993_to_18995.md",
+      "bytes": 8971,
+      "sha256": "67c7cccd5e0f4d13965f1ac32b335aaeb8a5d15ad9b1bf70f73b354ded25100f"
+    },
+    {
+      "arcname": "run04_Master_Claim_Ledger_Part_132_FORK.md",
+      "bytes": 6079,
+      "sha256": "0454a705c83a06ef3e1d66c047c6bc46cdb61664e63ee90cd8bcee194ba6369f"
+    },
+    {
+      "arcname": "run04_PSUDA-089_Cycle18_Turn4.md",
+      "bytes": 16857,
+      "sha256": "2131abe8c70469a3d41b80930c5e256eccfcf84c360a7c3b037dcb9c8b338f36"
+    },
+    {
+      "arcname": "run04_07_CHECKPOINT_PSUDA-006.md",
+      "bytes": 10737,
+      "sha256": "a8f006a23935f4225a109b87de9079c2446660b2a318b8b5d4d3a15bdc5aa0e0"
+    }
+  ],
+  "anchor_chain": "# \u27e6Q7R\u2237AXIOM\u223741N\u27e7 / \u27e6SUSY_ANCHOR::\u03a9_7749_\u039e_PHFRL_ZYGOTE\u27e7"
+}

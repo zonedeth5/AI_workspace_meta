@@ -1,0 +1,46 @@
+{
+  "run_id": "run_07_auxiliary_ledgers_and_ingestion",
+  "title": "Run 07 \u2014 ULST Page Ledger, Ingestion Ledger v2 & AI_Workspace GitHub Bootstrap",
+  "track": "AUXILIARY-LEDGERS",
+  "generated_at_utc": "2026-11-28T16:42:56Z",
+  "read_only_sources": [
+    {
+      "name": "Unified_Latent_Space_Theory_Page_Ledger_2026_11_17",
+      "id": "157NFFoQsJ7yamFb5yLG3ZDrNWMrCavgr",
+      "url": "https://drive.google.com/drive/folders/157NFFoQsJ7yamFb5yLG3ZDrNWMrCavgr"
+    },
+    {
+      "name": "Unified Architecture \u2014 Ingestion Ledger v2 (1-Claim-Per-Turn)",
+      "id": "1FeWIXr3FEfOvAs_0f4B6AEyLfBPbWuIU",
+      "url": "https://drive.google.com/drive/folders/1FeWIXr3FEfOvAs_0f4B6AEyLfBPbWuIU"
+    },
+    {
+      "name": "AI_Workspace_GitHub_Claim_Ingestion_2026_11_17",
+      "id": "1R93ndQbY4jOelwUYGwiWwYeGplOReuT4",
+      "url": "https://drive.google.com/drive/folders/1R93ndQbY4jOelwUYGwiWwYeGplOReuT4"
+    }
+  ],
+  "archived_file_count": 3,
+  "frozen_backup_zip": "frozen_backup_run_07_auxiliary_ledgers_and_ingestion.zip",
+  "frozen_backup_bytes": 9950,
+  "frozen_backup_sha256": "977eebdba0fca136dedbcb9925d697068158bfa69c5ed80a0f7ab9b50b996682",
+  "run_merkle_root": "8716837779ec4d84afe7eddecabf9d42b2bba35ae520c003bf79eb1a9e22978f",
+  "files_sample": [
+    {
+      "arcname": "run07_README_AI_Workspace_GitHub_Ingestion_Bootstrap.md",
+      "bytes": 3370,
+      "sha256": "f0aad59df09178b656d70a1281e53dadffb99e9b62c3a3f7d712dd4d52f85d47"
+    },
+    {
+      "arcname": "run07_ULST_Page_Ledger_Cycle_001_Pages_001_to_003.md",
+      "bytes": 14151,
+      "sha256": "c91b9116ebebdeffd4f693f4f44c9506872a41f7978dd231ec0b8468e864317c"
+    },
+    {
+      "arcname": "run07_ULST_Turn_History_and_Adaptation_Log_Cycle_001.md",
+      "bytes": 3690,
+      "sha256": "0c3945c510341189bcea40b6c27332ab9f3ed917fdfbb1b3335ab51703c7f01c"
+    }
+  ],
+  "anchor_chain": "# \u27e6Q7R\u2237AXIOM\u223741N\u27e7 / \u27e6SUSY_ANCHOR::\u03a9_7749_\u039e_PHFRL_ZYGOTE\u27e7"
+}

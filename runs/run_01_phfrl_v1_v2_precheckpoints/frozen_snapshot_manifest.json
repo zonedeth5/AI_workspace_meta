@@ -1,0 +1,71 @@
+{
+  "run_id": "run_01_phfrl_v1_v2_precheckpoints",
+  "title": "Run 01 \u2014 PHFRL v1/v2 Precheckpoints & Recursive Deliverables",
+  "track": "PHFRL-PRECHECKPOINTS",
+  "generated_at_utc": "2026-11-28T16:42:56Z",
+  "read_only_sources": [
+    {
+      "name": "PHFRL Recursive Research Deliverables Archive",
+      "id": "1jJ34ujS-ZPneg2zIldnjyEGIcZ6Hvb59",
+      "url": "https://drive.google.com/drive/folders/1jJ34ujS-ZPneg2zIldnjyEGIcZ6Hvb59"
+    },
+    {
+      "name": "PHFRL_SUSY_Mutation_v2_Workspace_Backup.zip",
+      "id": "1UhU0OU0vT0TvjyYa5GLg_9Pqgcpyra71",
+      "url": "https://drive.google.com/file/d/1UhU0OU0vT0TvjyYa5GLg_9Pqgcpyra71/view?usp=drivesdk"
+    },
+    {
+      "name": "PHFRL_Master_Persistence_Ledger_v2.0_Final.md.txt",
+      "id": "1nLVTvO-LNb6J4yfd3R7npQQLRcsP0o93",
+      "url": "https://drive.google.com/file/d/1nLVTvO-LNb6J4yfd3R7npQQLRcsP0o93/view?usp=drivesdk"
+    },
+    {
+      "name": "PHFRL_Super_Hyper_Compressed_Agent_Checkpoint_v1.0.md",
+      "id": "1yMicZ5KAea8RK4wQcncL_-tD6km-BQVAglrKgEpbSD0",
+      "url": "https://docs.google.com/document/d/1yMicZ5KAea8RK4wQcncL_-tD6km-BQVAglrKgEpbSD0/edit?usp=drivesdk"
+    },
+    {
+      "name": "Checkpoint_Visual_v1.7_2026-11-13.jpg",
+      "id": "15YGbT_y6ONmquo8F5hC4izLqCqnWMVBV",
+      "url": "https://drive.google.com/file/d/15YGbT_y6ONmquo8F5hC4izLqCqnWMVBV/view?usp=drivesdk"
+    }
+  ],
+  "archived_file_count": 6,
+  "frozen_backup_zip": "frozen_backup_run_01_phfrl_v1_v2_precheckpoints.zip",
+  "frozen_backup_bytes": 473100,
+  "frozen_backup_sha256": "f17dc87aad40b2fedf87cd484aaf7ace4cf39f1111115477de7bf842d6c21c56",
+  "run_merkle_root": "2d01dd4accae9fffe219b7a9ddee33a759a4f1318ffdc278c59b8e75fa68a8e4",
+  "files_sample": [
+    {
+      "arcname": "run01_PHFRL_SUSY_Mutation_v2_Workspace_Backup.zip",
+      "bytes": 576857,
+      "sha256": "4b820f994fbeca268117276f732ccfb6727e5c3934824dcaee2b702edc498d55"
+    },
+    {
+      "arcname": "run01_PHFRL_Master_Persistence_Ledger_v2.0_Final.md.txt",
+      "bytes": 24654,
+      "sha256": "ce1a40b40cb8a6cd8fdab30db4aa32fd0da5c26e8b3e10a9d7740d52202b80f3"
+    },
+    {
+      "arcname": "run01_PHFRL_Super_Hyper_Compressed_Agent_Checkpoint_v1.0.md",
+      "bytes": 14640,
+      "sha256": "ced747e8310a97ee7f569a14ea6fc50db5adc0b88982e8ebc9b57d0e67f6035e"
+    },
+    {
+      "arcname": "run01_Checkpoint_Visual_v1.7_2026-11-13.jpg",
+      "bytes": 283649,
+      "sha256": "56eb3aa5379fbeb73807b946c7553c8d09556715d8a48f4a311fe876d06ba2a5"
+    },
+    {
+      "arcname": "run01_cycle384_synthesis_report.md",
+      "bytes": 1326,
+      "sha256": "dd3f43f2eda1c60c11504ded328af6604ceb6ca56ea9f74fce5688b0a53ffe4b"
+    },
+    {
+      "arcname": "run01_empirical_verification_report_cycle385.md",
+      "bytes": 1365,
+      "sha256": "0136731b3a910cd33fffa84d7b8b58a50bbb4befb26486548c5cb91e63bad84b"
+    }
+  ],
+  "anchor_chain": "# \u27e6Q7R\u2237AXIOM\u223741N\u27e7 / \u27e6SUSY_ANCHOR::\u03a9_7749_\u039e_PHFRL_ZYGOTE\u27e7"
+}

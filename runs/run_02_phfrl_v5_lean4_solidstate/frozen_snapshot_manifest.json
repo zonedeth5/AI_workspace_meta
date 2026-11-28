@@ -1,0 +1,46 @@
+{
+  "run_id": "run_02_phfrl_v5_lean4_solidstate",
+  "title": "Run 02 \u2014 PHFRL v5.0 Lean 4 Formal Proofs & Solid-State Backup",
+  "track": "PHFRL-V5-LEAN4",
+  "generated_at_utc": "2026-11-28T16:42:56Z",
+  "read_only_sources": [
+    {
+      "name": "PHFRL_Lean4_Mathematical_Proof_Workspace",
+      "id": "1is5ZEiF9A7X5ixs4Htzq9dKDXb_dYqwR",
+      "url": "https://drive.google.com/drive/folders/1is5ZEiF9A7X5ixs4Htzq9dKDXb_dYqwR"
+    },
+    {
+      "name": "00_SolidState_Jumpstart_Backup_Staging_v5.0",
+      "id": "1WAuTgDK2mFHlCMQShRIh_IZVqXV0B97C",
+      "url": "https://drive.google.com/drive/folders/1WAuTgDK2mFHlCMQShRIh_IZVqXV0B97C"
+    },
+    {
+      "name": "03_Gemini_User_Skills_Full_Backup_v5.0",
+      "id": "1tE2z7PAI0EZ-jHw2k9y7B-mqqdoaqpEE",
+      "url": "https://drive.google.com/drive/folders/1tE2z7PAI0EZ-jHw2k9y7B-mqqdoaqpEE"
+    }
+  ],
+  "archived_file_count": 3,
+  "frozen_backup_zip": "frozen_backup_run_02_phfrl_v5_lean4_solidstate.zip",
+  "frozen_backup_bytes": 27646,
+  "frozen_backup_sha256": "51548f3372464f38cea967d409c799c4462e951f3f2c63a55162d9bd2d7fbe9a",
+  "run_merkle_root": "b39ef9eb12903a8c3fe40c0d8c52ce98a46c6909531e328e03ddfee3badd1657",
+  "files_sample": [
+    {
+      "arcname": "run02_PHFRL_v5_Omega_Monolith_Grand_Unified_Lean4_Codex.md",
+      "bytes": 27638,
+      "sha256": "c873e2ec069e8bf221a79f6b6989c61c5f2c3ba70069a5f3db08483ef49f954f"
+    },
+    {
+      "arcname": "run02_PHFRL_v5_Flattened_Successor_Bootstrap_Prompt_and_Fidelity_Audit.md",
+      "bytes": 26796,
+      "sha256": "e65fe61cc3793f2b740f80372ac03c7b16a995745afa156fb689b285139aaa3e"
+    },
+    {
+      "arcname": "run02_Master_Lean4_Formal_Proof_Compilation_Ledger_v5.0.md",
+      "bytes": 20008,
+      "sha256": "8df05c737b3eaf110fba89c5e54106782bced15283bab65a469d2508e8639998"
+    }
+  ],
+  "anchor_chain": "# \u27e6Q7R\u2237AXIOM\u223741N\u27e7 / \u27e6SUSY_ANCHOR::\u03a9_7749_\u039e_PHFRL_ZYGOTE\u27e7"
+}
