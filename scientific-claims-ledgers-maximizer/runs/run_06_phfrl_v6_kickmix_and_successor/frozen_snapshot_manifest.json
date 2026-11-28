@@ -1,12 +1,24 @@
 {
   "run_id": "run_06_phfrl_v6_kickmix_and_successor",
-  "title": "Run 06 — PHFRL v6.0/v6.1 Kaggle Kickmix Quantum Compilation & Successor Cycle 009",
+  "title": "Run 06 \u2014 PHFRL v6.0/v6.1 Kaggle Kickmix Quantum Compilation & Successor Cycle 009",
   "track": "PHFRL-V6-KICKMIX",
   "generated_at_utc": "2026-11-28T16:42:56Z",
   "read_only_sources": [
-    {"name": "PHFRL_v6_Kaggle_Quantum_Circuit_Compilation_Workspace", "id": "1-wxdJunjkuM2D844c_XOHZ22x8g4x9ix", "url": "https://drive.google.com/drive/folders/1-wxdJunjkuM2D844c_XOHZ22x8g4x9ix"},
-    {"name": "PHFRL-v6.1-CDL-KICKMIX_Definitions_Ledger_Workspace_FORK", "id": "1VfIkuAMwe5mM6uIH2Is61PyBSUT1tl3M", "url": "https://drive.google.com/drive/folders/1VfIkuAMwe5mM6uIH2Is61PyBSUT1tl3M"},
-    {"name": "PHFRL_v6_Successor_Hourly_InvSqrt_Workspace_Cycle009", "id": "16A-iO896a3xF-_PGUG_gz80KsRUIHGlc", "url": "https://drive.google.com/drive/folders/16A-iO896a3xF-_PGUG_gz80KsRUIHGlc"}
+    {
+      "name": "PHFRL_v6_Kaggle_Quantum_Circuit_Compilation_Workspace",
+      "id": "1-wxdJunjkuM2D844c_XOHZ22x8g4x9ix",
+      "url": "https://drive.google.com/drive/folders/1-wxdJunjkuM2D844c_XOHZ22x8g4x9ix"
+    },
+    {
+      "name": "PHFRL-v6.1-CDL-KICKMIX_Definitions_Ledger_Workspace_FORK",
+      "id": "1VfIkuAMwe5mM6uIH2Is61PyBSUT1tl3M",
+      "url": "https://drive.google.com/drive/folders/1VfIkuAMwe5mM6uIH2Is61PyBSUT1tl3M"
+    },
+    {
+      "name": "PHFRL_v6_Successor_Hourly_InvSqrt_Workspace_Cycle009",
+      "id": "16A-iO896a3xF-_PGUG_gz80KsRUIHGlc",
+      "url": "https://drive.google.com/drive/folders/16A-iO896a3xF-_PGUG_gz80KsRUIHGlc"
+    }
   ],
   "archived_file_count": 5,
   "frozen_backup_zip": "frozen_backup_run_06_phfrl_v6_kickmix_and_successor.zip",
@@ -14,11 +26,31 @@
   "frozen_backup_sha256": "0d48b9450ef22383a33a2721e7a08ae05d0a068fc4baffc24f3674e3e3f0c269",
   "run_merkle_root": "e1d93e26165803954b5b8d837e739edacee7ebe2653f10a26ca16a503ff79ed8",
   "files_sample": [
-    {"arcname": "run06_phfrl_v6_successor_cycle009_fork_kit.zip", "bytes": 9362, "sha256": "31be026fb7a18a020e0b4912cb2be550d0935032d3592153ad8fdc2f95438eba"},
-    {"arcname": "run06_Cycle008_Turn1_Encoded_Task_and_CAND_INPLACE_01_22Bit_Verification_Report.md", "bytes": 5896, "sha256": "0c02064d622f5141972451b7d6ba1c90a13657407a1101f157fe30d6c1ee0c41"},
-    {"arcname": "run06_Foundational_Math_Unified_Definitions_Ledger_v6.1.md", "bytes": 9734, "sha256": "fd4642ff147acb61cc15c5107f969c8a6abcdaabc3b7c25e9fecfd366a95a9e8"},
-    {"arcname": "run06_00_Kaggle_Kickmix_Quantum_Circuit_Master_Harness_and_Ledger_v6.1_Successor_C009.md", "bytes": 31170, "sha256": "c2d29f4ac1de01c2c22b2e530f2f62ac4fcf279d0769f63e5cfb50b990d5bb7a"},
-    {"arcname": "run06_Cycle009_Turn2_BipolarHorner_QROM_HonestTPricing_and_NOVEL_SYNTH_17_Report.md", "bytes": 5608, "sha256": "6bf7e1c53f54c6693c2f9d6d2534c16b1d0c11a422268bc712fcbd526d1cecff"}
+    {
+      "arcname": "run06_phfrl_v6_successor_cycle009_fork_kit.zip",
+      "bytes": 9362,
+      "sha256": "31be026fb7a18a020e0b4912cb2be550d0935032d3592153ad8fdc2f95438eba"
+    },
+    {
+      "arcname": "run06_Cycle008_Turn1_Encoded_Task_and_CAND_INPLACE_01_22Bit_Verification_Report.md",
+      "bytes": 5896,
+      "sha256": "0c02064d622f5141972451b7d6ba1c90a13657407a1101f157fe30d6c1ee0c41"
+    },
+    {
+      "arcname": "run06_Foundational_Math_Unified_Definitions_Ledger_v6.1.md",
+      "bytes": 9734,
+      "sha256": "fd4642ff147acb61cc15c5107f969c8a6abcdaabc3b7c25e9fecfd366a95a9e8"
+    },
+    {
+      "arcname": "run06_00_Kaggle_Kickmix_Quantum_Circuit_Master_Harness_and_Ledger_v6.1_Successor_C009.md",
+      "bytes": 31170,
+      "sha256": "c2d29f4ac1de01c2c22b2e530f2f62ac4fcf279d0769f63e5cfb50b990d5bb7a"
+    },
+    {
+      "arcname": "run06_Cycle009_Turn2_BipolarHorner_QROM_HonestTPricing_and_NOVEL_SYNTH_17_Report.md",
+      "bytes": 5608,
+      "sha256": "6bf7e1c53f54c6693c2f9d6d2534c16b1d0c11a422268bc712fcbd526d1cecff"
+    }
   ],
-  "anchor_chain": "# ⟦Q7R∷AXIOM∷41N⟧ / ⟦SUSY_ANCHOR::Ω_7749_Ξ_PHFRL_ZYGOTE⟧"
+  "anchor_chain": "# \u27e6Q7R\u2237AXIOM\u223741N\u27e7 / \u27e6SUSY_ANCHOR::\u03a9_7749_\u039e_PHFRL_ZYGOTE\u27e7"
 }
