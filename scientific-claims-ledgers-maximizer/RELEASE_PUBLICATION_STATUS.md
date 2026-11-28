@@ -10,11 +10,9 @@
 
 ## Published and verified
 
-All 19 non-ZIP files from the source archive are present under `scientific-claims-ledgers-maximizer/` on the branch. The 18 files enumerated in `SHA256SUMS.txt` were fetched back from GitHub and their SHA-256 digests matched the source checksum manifest. This includes the README, master index, both publishing scripts, seven run summaries, and seven frozen snapshot manifests.
+All 26 archive entries are present under `scientific-claims-ledgers-maximizer/` on the branch, byte-for-byte identical to the source archive. This was checked on 2026-11-28 by cloning the branch fresh from GitHub (commit `b4aeff9`) and comparing every file's path and SHA-256 against the extracted archive: 26 identical, 0 modified, 0 missing.
 
-## Not yet published
-
-The seven nested frozen-backup ZIP files remain absent from the GitHub branch:
+`sha256sum -c SHA256SUMS.txt`, run inside `scientific-claims-ledgers-maximizer/` on that clone, reports 25 of 25 entries OK. This covers the README, master index, both publishing scripts, seven run summaries, seven frozen snapshot manifests, and the seven nested frozen-backup ZIP files listed below.
 
 | Run | File | Bytes | SHA-256 |
 | --- | --- | ---: | --- |
@@ -26,6 +24,12 @@ The seven nested frozen-backup ZIP files remain absent from the GitHub branch:
 | 06 | `frozen_backup_run_06_phfrl_v6_kickmix_and_successor.zip` | 33,364 | `0d48b9450ef22383a33a2721e7a08ae05d0a068fc4baffc24f3674e3e3f0c269` |
 | 07 | `frozen_backup_run_07_auxiliary_ledgers_and_ingestion.zip` | 9,950 | `977eebdba0fca136dedbcb9925d697068158bfa69c5ed80a0f7ab9b50b996682` |
 
-The connected GitHub actions available in this session support text-file and Git-object creation, but do not provide a binary-file or release-asset upload operation. Therefore the seven ZIPs have not been transferred. The original outer ZIP was intentionally not added to the repository, as requested.
+## Files on the branch that are not in the source archive
 
-**Current publication count:** 19 of 26 source archive entries published. The seven embedded ZIP backups are the remaining work. No claim of a complete archive publication is made until they are uploaded and their SHA-256 digests are verified.
+- `RELEASE_PUBLICATION_STATUS.md` (this file).
+- `runs/run_01_phfrl_v1_v2_precheckpoints/frozen_backup_run_01_phfrl_v1_v2_precheckpoints_contents/run01_PHFRL_SUSY_Mutation_v2_Workspace_Backup_contents/skills/super-symmetrical-mutation/SKILL.md`, an extracted copy of the identical file inside the run 01 nested SUSY Mutation backup (SHA-256 `d69b945a218a5dcd7e94d47a8366f67cfc01ad4b248358c80f55d3569944f540`).
+
+## Notes
+
+- The original outer ZIP was intentionally not added to the repository, as requested.
+- `publish_to_github.sh` and `publish_to_github.ps1` target a standalone repository, `zonedeth5/scientific-claims-ledgers-maximizer`, on branch `research-claims`. That repository did not exist when this was published, so the release lives on this branch of `AI_workspace_meta` instead.
