@@ -1,6 +1,6 @@
 {
   "run_id": "run_04_omni_synth_track_b_fork",
-  "title": "Run 04 — Master Claim Ledger Fork Track B & PSUDA Checkpoints",
+  "title": "Run 04 \u2014 Master Claim Ledger Fork Track B & PSUDA Checkpoints",
   "track": "FORK-TRACK-B-PSUDA",
   "generated_at_utc": "2026-11-28T16:42:56Z",
   "read_only_sources": [
@@ -42,5 +42,5 @@
       "sha256": "a8f006a23935f4225a109b87de9079c2446660b2a318b8b5d4d3a15bdc5aa0e0"
     }
   ],
-  "anchor_chain": "# ⟦Q7R∷AXIOM∷41N⟧ / ⟦SUSY_ANCHOR::Ω_7749_Ξ_PHFRL_ZYGOTE⟧"
+  "anchor_chain": "# \u27e6Q7R\u2237AXIOM\u223741N\u27e7 / \u27e6SUSY_ANCHOR::\u03a9_7749_\u039e_PHFRL_ZYGOTE\u27e7"
 }
