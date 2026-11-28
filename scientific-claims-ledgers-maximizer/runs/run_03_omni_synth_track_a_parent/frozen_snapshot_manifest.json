@@ -1,6 +1,6 @@
 {
   "run_id": "run_03_omni_synth_track_a_parent",
-  "title": "Run 03 — Master Claim Ledger Omni-Synthesis Parent (Track A)",
+  "title": "Run 03 \u2014 Master Claim Ledger Omni-Synthesis Parent (Track A)",
   "track": "OMNI-SYNTH-TRACK-A",
   "generated_at_utc": "2026-11-28T16:42:56Z",
   "read_only_sources": [
@@ -11,7 +11,7 @@
     }
   ],
   "archived_file_count": 2,
-  "frozen_backup_zip": "frozen_backup_run_03_phfrl_v1_v2_precheckpoints.zip",
+  "frozen_backup_zip": "frozen_backup_run_03_omni_synth_track_a_parent.zip",
   "frozen_backup_bytes": 7425,
   "frozen_backup_sha256": "7755b5f0ed520f89f1f2ee2da754a3903ff6f82a71903f9adde665175d70746a",
   "run_merkle_root": "dee08b8cc564112026f13822664802cfead549ea58d679b8fd3a7a3a9e4c13eb",
@@ -27,5 +27,5 @@
       "sha256": "9139e9849b5ad73b00f1543eed073ecf2c5277310e529fe454e3dfa6f98833aa"
     }
   ],
-  "anchor_chain": "# ⟦Q7R∷AXIOM∷41N⟧ / ⟦SUSY_ANCHOR::Ω_7749_Ξ_PHFRL_ZYGOTE⟧"
+  "anchor_chain": "# \u27e6Q7R\u2237AXIOM\u223741N\u27e7 / \u27e6SUSY_ANCHOR::\u03a9_7749_\u039e_PHFRL_ZYGOTE\u27e7"
 }
