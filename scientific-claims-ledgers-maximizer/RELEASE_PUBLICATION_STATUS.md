@@ -33,3 +33,4 @@ All 26 archive entries are present under `scientific-claims-ledgers-maximizer/` 
 
 - The original outer ZIP was intentionally not added to the repository, as requested.
 - `publish_to_github.sh` and `publish_to_github.ps1` target a standalone repository, `zonedeth5/scientific-claims-ledgers-maximizer`, on branch `research-claims`. That repository did not exist when this was published, so the release lives on this branch of `AI_workspace_meta` instead.
+- The same 26 files are also published at the repository root of the `research-claims` branch of `AI_workspace_meta` (commit `6bd3241`), laid out exactly as `publish_to_github.sh` produces them. A fresh clone of that branch was compared with the source archive on 2026-11-28: 26 identical, 0 modified, 0 missing, 0 extra, and `sha256sum -c SHA256SUMS.txt` reports 25 of 25 OK.
