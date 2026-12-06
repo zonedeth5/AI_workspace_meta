@@ -1,4 +1,4 @@
-name: Kaggle candidate build and verification
+﻿name: Kaggle candidate build and verification
 
 on:
   workflow_dispatch:
@@ -12,7 +12,9 @@ jobs:
     steps:
       - name: Checkout branch
         uses: actions/checkout@v4
+
       - name: Verify branch and trigger
         run: |
           echo "Branch: phfrl-v65-fork-sub64q-phasefolded-invsqrt-c025"
           echo "Event: ${{ github.event_name }}"
+          ls -la .github/workflows
