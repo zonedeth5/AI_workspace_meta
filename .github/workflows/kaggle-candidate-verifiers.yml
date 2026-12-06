@@ -2,6 +2,27 @@
 
 on:
   workflow_dispatch:
+    inputs:
+      publish_live:
+        description: "Publish verified artifacts live"
+        required: false
+        default: "false"
+        type: string
+      verifier_mode:
+        description: "Verifier execution mode"
+        required: false
+        default: "standard"
+        type: string
+      shots:
+        description: "Number of verifier shots"
+        required: false
+        default: "1024"
+        type: string
+      fork_root:
+        description: "Target fork root directory or ref"
+        required: false
+        default: "E:\\PHFRL_Fork_Repo"
+        type: string
   push:
     branches:
       - "phfrl-v65-fork-sub64q-phasefolded-invsqrt-c025"
@@ -13,8 +34,11 @@ jobs:
       - name: Checkout branch
         uses: actions/checkout@v4
 
-      - name: Verify branch and trigger
+      - name: Print dispatch inputs
         run: |
           echo "Branch: phfrl-v65-fork-sub64q-phasefolded-invsqrt-c025"
           echo "Event: ${{ github.event_name }}"
-          ls -la .github/workflows
+          echo "publish_live: ${{ github.event.inputs.publish_live }}"
+          echo "verifier_mode: ${{ github.event.inputs.verifier_mode }}"
+          echo "shots: ${{ github.event.inputs.shots }}"
+          echo "fork_root: ${{ github.event.inputs.fork_root }}"
