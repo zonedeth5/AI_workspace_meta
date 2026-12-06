@@ -1,0 +1,7 @@
+state/.phfrl_gh_env.json
+state/*.pem
+*.bak_*
+*.orig_profile_*
+*.pre_clean_pem_*
+logs/*.log
+logs/*.jsonl
