@@ -1,0 +1,23 @@
+﻿{
+    "schema":  "phfrl.unified_build_direction.v1",
+    "updated_at":  "2026-12-07T00:18:49.5718309Z",
+    "canonical_endpoints":  {
+                                "admin_bus_mcp":  "http://127.0.0.1:8765/mcp",
+                                "local_pc_agent":  "http://127.0.0.1:8766/mcp"
+                            },
+    "scheduled_tasks":  [
+                            "PHFRL_Local_PC_Agent_Boot",
+                            "PHFRL_Local_PC_Health_Check"
+                        ],
+    "scripts":  [
+                    "Start_PHFRL_Local_PC_Agent.ps1",
+                    "Run_PHFRL_Local_PC_Check.ps1",
+                    "Start_PHFRL_Local_PC_Tunnel.ps1"
+                ],
+    "safety_invariants":  [
+                              "Loopback-only binding (127.0.0.1) unless explicitly tunneled",
+                              "Automatic .bak_ backup prior to file overwrite",
+                              "Block protected system paths (C:\\Windows, C:\\Program Files)",
+                              "Exclude .bak_*, logs/, state/screen_captures/, and secret vaults via .gitignore"
+                          ]
+}
