@@ -228,10 +228,10 @@ yaml_state_persistence_footer:
       - enumerated_required_inputs
     active_pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-003
     active_pointer_path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
-    active_pointer_commit: 5291297ac18944d96121d0efdb886f69fdd944a7
-    active_task_id: SSMS-SX-C0001-T01-C1-RECOVERY-GATE-v1
-    active_task_path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
-    active_task_commit: 6f744301a15e52a4043c40bf087fa552514f3a8a
+    active_pointer_commit: RESOLVE_FROM_CURRENT_STATE_INDEX
+    active_task_id: RESOLVE_FROM_ACTIVE_POINTER
+    active_task_path: RESOLVE_FROM_ACTIVE_POINTER
+    active_task_commit: RESOLVE_FROM_ACTIVE_POINTER
     next_pointer_id: null
     next_task_setup_status: PREPARED_WAITING_FOR_USER_INPUT
     next_turn_must_assume_no_conversation_history: true
