@@ -1,0 +1,76 @@
+pointer_schema: SSMS-SX-ATOMIC-POINTER-v1
+pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-003
+status: WAITING_FOR_USER_INPUT
+run_id: 1
+cycle_id: 1
+cycle_turn: 1
+component_id: C1
+component_name: Candidate Sources and Provenance
+task_id: SSMS-SX-C0001-T01-C1-RECOVERY-GATE-v1
+task_document:
+  path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
+  ref: aeecdb0b87b8ea3dfcaf79af617422f0ca33d186
+  ref_type: immutable_commit
+  content_sha256: NOT_COMPUTED
+base_read_order:
+  - path: research/ssms-sx/governance/SSMS_SX_NINE_TURN_CONSTITUTIONAL_AMENDMENT_v1.md
+    ref: 9e2fcb8dfc8738142f11328f068932df2a892481
+  - path: research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v1.yaml
+    ref: cb619e1a35e571e5d5599976661a8c0ffb801c90
+  - path: research/ssms-sx/governance/SSMS_SX_STATELESS_TURN_EXECUTION_CONTRACT_v1.md
+    ref: 22f03a4ac18dd009d4598090a05330a5461defb8
+  - path: research/ssms-sx/state/CURRENT_STATE_INDEX_v1.yaml
+    ref: 6d40d70959e7e7477a2a74e0a445360f90317668
+  - path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
+    ref: SELF_REFERENCE_RESOLVED_BY_STATE_INDEX
+  - path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
+    ref: aeecdb0b87b8ea3dfcaf79af617422f0ca33d186
+required_inputs:
+  - id: SOURCE_REGISTER
+    path: research/ssms-sx/provenance/CANDIDATE_SOURCE_REGISTER_CYCLE_0001_TURN_01.md
+    ref: 3ba20baf476b3bcb4c26c8e8462ef83260998fd0
+    status: RECORDED
+  - id: SOURCE_REGISTER_ADDENDUM
+    path: research/ssms-sx/provenance/CANDIDATE_SOURCE_REGISTER_CYCLE_0001_TURN_01_ADDENDUM_01.md
+    ref: 68a1ed1fbcec1520a6da8f6e4c299505391f915a
+    status: RECORDED
+  - id: AUTHORITATIVE_PROTOCOL
+    library_file_id: libfile_71a0c45c35dc8191aae2165d9ac5c6d2
+    status: RECOVERED_SPECIFICATION
+  - id: HISTORICAL_VALIDATOR_AND_TESTS
+    expected:
+      - src/ssms_sx_validator.py
+      - tests/test_validator.py
+    status: NOT_LOCATED_IN_BOUNDED_SEARCH
+allowed_scope:
+  - inspect_user_supplied_zip
+  - verify_source_identity_and_hashes
+  - append_only_provenance_records
+  - clean_room_bootstrap_only_after_explicit_authorization
+prohibited_scope:
+  - candidate_code_execution
+  - network_candidate_discovery_or_retrieval
+  - promotion
+  - historical_continuity_claim_without_verified_source
+acceptance_criteria:
+  - authoritative_source_recovered_and_hash_checked_or_clean_room_explicitly_authorized
+  - historical_and_new_evidence_separated
+  - known_defects_preserved_as_regression_requirements
+stop_conditions:
+  - no_zip_and_no_clean_room_authorization
+  - hash_mismatch
+  - unclear_source_identity_or_license
+handoff:
+  next_pointer_id: null
+  next_task: determined only after user input is inspected
+  next_turn_may_advance_cycle_index: false
+verification:
+  constitutional_docs_read: true
+  footer_schema_read: true
+  execution_contract_read: true
+  state_index_exists: PENDING
+  task_file_fetchback: PENDING
+  pointer_file_fetchback: PENDING
+  immutable_task_ref: true
+  content_sha256: NOT_COMPUTED
+  handoff_ready: false
