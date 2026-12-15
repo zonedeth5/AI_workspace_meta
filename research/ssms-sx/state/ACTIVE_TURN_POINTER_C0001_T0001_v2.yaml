@@ -6,19 +6,21 @@ cycle_id: 1
 cycle_turn: 1
 component_id: C1
 component_name: Candidate Sources and Provenance
-task_id: SSMS-SX-C0001-T01-C1-RECOVERY-GATE-v1
+task_id: SSMS-SX-C0001-T01-C1-RECOVERY-GATE-v2
 task_document:
-  path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
-  ref: 6f744301a15e52a4043c40bf087fa552514f3a8a
+  path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v2.md
+  ref: 40c71777ffdbcf5ef13dc9429df4d51d24cc6578
   ref_type: immutable_commit
   content_sha256: NOT_COMPUTED
 base_read_order:
   - path: research/ssms-sx/governance/SSMS_SX_NINE_TURN_CONSTITUTIONAL_AMENDMENT_v1.md
     ref: 9e2fcb8dfc8738142f11328f068932df2a892481
-  - path: research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v1.yaml
-    ref: cb619e1a35e571e5d5599976661a8c0ffb801c90
+  - path: research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v2.yaml
+    ref: 368b210063526dd59ea88f8c799f25c96059cf88
+  - path: research/ssms-sx/governance/SSMS_SX_ATOMIC_POINTER_GOVERNANCE_AMENDMENT_v1.md
+    ref: 3b64c0ec6d58949e4c83815fef5fe6cf9a50b4d3
   - path: research/ssms-sx/governance/SSMS_SX_STATELESS_TURN_EXECUTION_CONTRACT_v1.md
-    ref: 22f03a4ac18dd009d4598090a05330a5461defb8
+    ref: 501753da6bfd8d482ea586bd13cd04e056240320
   - path: research/ssms-sx/state/CURRENT_STATE_INDEX_v1.yaml
     ref: branch_head_at_bootstrap
   - path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
