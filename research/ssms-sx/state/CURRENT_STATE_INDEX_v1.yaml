@@ -1,0 +1,27 @@
+state_index_schema: SSMS-SX-STATE-INDEX-v1
+workspace: zonedeth5/AI_workspace_meta
+branch: scientific-claims-ledgers-maximizer
+run_id: 1
+run_objective: Build a reproducible architecture-evaluation harness
+cycle_id: 1
+cycle_status: ACTIVE_BLOCKED
+cycle_turn: 1
+turns_per_cycle: 9
+component_id: C1
+component_name: Candidate Sources and Provenance
+component_acceptance: PARTIAL
+active_pointer:
+  path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
+  ref: 6d40d70959e7e7477a2a74e0a445360f90317668
+  pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-003
+status: WAITING_FOR_USER_INPUT
+historical_pointer_refs:
+  - research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v1.yaml
+next_turn_setup:
+  task_document: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
+  immutable_ref: aeecdb0b87b8ea3dfcaf79af617422f0ca33d186
+  required_user_input:
+    - authoritative SSMS-SX project ZIP containing src/ssms_sx_validator.py and tests/test_validator.py
+    - explicit authorization for clean-room reimplementation under a new source identity
+  may_advance_cycle_turn: false
+  handoff_status: WAITING_FOR_USER_INPUT
