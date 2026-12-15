@@ -1,0 +1,69 @@
+pointer_schema: SSMS-SX-ATOMIC-POINTER-v1
+pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-002
+status: ACTIVE_BLOCKED
+run_id: 1
+cycle_id: 1
+cycle_turn: 1
+component_id: C1
+component_name: Candidate Sources and Provenance
+task_id: SSMS-SX-C0001-T01-C1-SOURCE-PROVENANCE-v2
+task_document:
+  path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_SOURCE_PROVENANCE_TASK_v2.md
+  ref: scientific-claims-ledgers-maximizer
+  ref_type: branch_ref_pending_commit_pin
+  content_sha256: NOT_COMPUTED
+base_read_order:
+  - research/ssms-sx/governance/SSMS_SX_NINE_TURN_CONSTITUTIONAL_AMENDMENT_v1.md
+  - research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v1.yaml
+  - research/ssms-sx/governance/SSMS_SX_STATELESS_TURN_EXECUTION_CONTRACT_v1.md
+  - research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v1.yaml
+  - research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_SOURCE_PROVENANCE_TASK_v2.md
+required_inputs:
+  - id: SOURCE_REGISTER
+    path: research/ssms-sx/provenance/CANDIDATE_SOURCE_REGISTER_CYCLE_0001_TURN_01.md
+    status: PRESENT_RECORDED_PREVIOUSLY
+  - id: SOURCE_REGISTER_ADDENDUM
+    path: research/ssms-sx/provenance/CANDIDATE_SOURCE_REGISTER_CYCLE_0001_TURN_01_ADDENDUM_01.md
+    status: PRESENT_RECORDED_PREVIOUSLY
+  - id: AUTHORITATIVE_PROTOCOL
+    library_file_id: libfile_71a0c45c35dc8191aae2165d9ac5c6d2
+    status: RECOVERED_SPECIFICATION
+  - id: HISTORICAL_VALIDATOR_AND_TESTS
+    expected:
+      - src/ssms_sx_validator.py
+      - tests/test_validator.py
+    status: NOT_LOCATED_IN_BOUNDED_SEARCH
+allowed_scope:
+  - source_inventory
+  - provenance_verification
+  - request_missing_authoritative_source
+  - append_only_evidence_records
+prohibited_scope:
+  - candidate_code_execution
+  - validator_patch_without_authoritative_source_or_clean_room_authorization
+  - promotion
+  - network_candidate_discovery_or_retrieval
+acceptance_criteria:
+  - authoritative_source_identity_established_or_missing_source_explicitly_recorded
+  - known_defect_conditions_preserved
+  - unrelated_prototypes_not_substituted
+  - evidence_and_provenance_append_only
+stop_conditions:
+  - missing_source_bytes
+  - hash_mismatch
+  - unclear_license_or_provenance
+  - non_authoritative_source_only
+handoff:
+  next_pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-003
+  next_task: C1 source recovery or explicit clean-room authorization
+  required_user_input:
+    - authoritative SSMS-SX project ZIP containing src/ssms_sx_validator.py and tests/test_validator.py
+    - OR explicit authorization for a clean-room reimplementation under a new source identity
+  next_turn_may_advance_cycle_index: false
+verification:
+  task_file_fetchback: PENDING
+  pointer_file_fetchback: PENDING
+  task_content_hash: NOT_COMPUTED
+  pointer_content_hash: NOT_COMPUTED
+  all_required_paths_verified: PARTIAL
+  handoff_ready: false
