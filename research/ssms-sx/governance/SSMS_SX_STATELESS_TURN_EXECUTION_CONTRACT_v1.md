@@ -10,7 +10,7 @@
 Every worker/turn MUST execute this sequence before acting:
 
 1. Read `research/ssms-sx/governance/SSMS_SX_NINE_TURN_CONSTITUTIONAL_AMENDMENT_v1.md`.
-2. Read `research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v1.yaml`.
+2. Read `research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v2.yaml`.
 3. Read this contract.
 4. Read the current state index named by the atomic pointer.
 5. Resolve and read exactly the task document referenced by `active_task_pointer`.
