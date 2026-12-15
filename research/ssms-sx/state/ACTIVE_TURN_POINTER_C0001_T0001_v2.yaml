@@ -9,7 +9,7 @@ component_name: Candidate Sources and Provenance
 task_id: SSMS-SX-C0001-T01-C1-RECOVERY-GATE-v1
 task_document:
   path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
-  ref: aeecdb0b87b8ea3dfcaf79af617422f0ca33d186
+  ref: 6f744301a15e52a4043c40bf087fa552514f3a8a
   ref_type: immutable_commit
   content_sha256: NOT_COMPUTED
 base_read_order:
@@ -20,7 +20,7 @@ base_read_order:
   - path: research/ssms-sx/governance/SSMS_SX_STATELESS_TURN_EXECUTION_CONTRACT_v1.md
     ref: 22f03a4ac18dd009d4598090a05330a5461defb8
   - path: research/ssms-sx/state/CURRENT_STATE_INDEX_v1.yaml
-    ref: 6d40d70959e7e7477a2a74e0a445360f90317668
+    ref: bd742cd956ecbb6dd475cccb0aa50d1796da7af8
   - path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
     ref: SELF_REFERENCE_RESOLVED_BY_STATE_INDEX
   - path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
@@ -68,7 +68,7 @@ verification:
   constitutional_docs_read: true
   footer_schema_read: true
   execution_contract_read: true
-  state_index_exists: PENDING
+  state_index_exists: true
   task_file_fetchback: PENDING
   pointer_file_fetchback: PENDING
   immutable_task_ref: true
