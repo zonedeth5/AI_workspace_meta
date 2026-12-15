@@ -12,14 +12,14 @@ component_name: Candidate Sources and Provenance
 component_acceptance: PARTIAL
 active_pointer:
   path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
-  ref: 9ac3082c6eaae103eacd98a7fc8d8b9d0954577f
+  ref: 5291297ac18944d96121d0efdb886f69fdd944a7
   pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-003
 status: WAITING_FOR_USER_INPUT
 historical_pointer_refs:
   - research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v1.yaml
 next_turn_setup:
   task_document: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
-  immutable_ref: aeecdb0b87b8ea3dfcaf79af617422f0ca33d186
+  immutable_ref: 6f744301a15e52a4043c40bf087fa552514f3a8a
   required_user_input:
     - authoritative SSMS-SX project ZIP containing src/ssms_sx_validator.py and tests/test_validator.py
     - explicit authorization for clean-room reimplementation under a new source identity
