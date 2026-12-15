@@ -12,7 +12,7 @@ component_name: Candidate Sources and Provenance
 component_acceptance: PARTIAL
 active_pointer:
   path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
-  ref: 0af40fb83cf06a224a94112253b65c4b1136e3e9
+  ref: ccf59a72972d2897e9ad969bdb1169bb337a4b55
   pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-003
 status: WAITING_FOR_USER_INPUT
 historical_pointer_refs:
