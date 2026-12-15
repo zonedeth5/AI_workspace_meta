@@ -14,6 +14,10 @@ active_pointer:
   path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
   ref: f84f5b36c8c863e6269d59bbd6f568b2ebfa21b3
   pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-003
+claim_refs:
+  - path: research/ssms-sx/knowledge/SSMS_SX_GOV_C001_T001_CLM_001_ATOMIC_BOOTSTRAP.md
+    immutable_ref: 951b6fb6930fcc53703bc4e63087e5900916f49c
+    claim_id: SSMS-SX-GOV-C001-T001-CLM-001
 status: WAITING_FOR_USER_INPUT
 historical_pointer_refs:
   - research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v1.yaml
