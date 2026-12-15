@@ -16,7 +16,7 @@ base_read_order:
   - path: research/ssms-sx/governance/SSMS_SX_NINE_TURN_CONSTITUTIONAL_AMENDMENT_v1.md
     ref: 9e2fcb8dfc8738142f11328f068932df2a892481
   - path: research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v2.yaml
-    ref: e69ef4fd8c2fa71e9ff51a0a904c67a1bb8df005
+    ref: 9c3098c8e263b8561119c106ce54da7461cfb15f
   - path: research/ssms-sx/governance/SSMS_SX_ATOMIC_POINTER_GOVERNANCE_AMENDMENT_v1.md
     ref: a011a247c063ef4ef7b300d2d0299b3ae3ba82d9
   - path: research/ssms-sx/governance/SSMS_SX_STATELESS_TURN_EXECUTION_CONTRACT_v1.md
