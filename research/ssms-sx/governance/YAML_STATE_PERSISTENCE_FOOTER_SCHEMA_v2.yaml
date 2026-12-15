@@ -1,0 +1,262 @@
+# Canonical SSMS-SX YAML State Persistence Footer — successor schema
+# Schema version: 2.0.0
+# Constitutional requirement: emit every field in chat on every turn.
+# Values below are typed placeholders/defaults; replace them with observed current state.
+yaml_state_persistence_footer:
+  protocol: SSMS-SX
+  state_schema: SSMS-SX-COLD-STATE-v1
+  footer_schema_version: "2.0.0"
+  amendment_id: SSMS-SX-9T-CONSTITUTION-AMD-001
+  anchor: "⟦Q7R∷AXIOM∷41N⟧"
+
+  identity:
+    workspace: "zonedeth5/AI_workspace_meta"
+    branch: "scientific-claims-ledgers-maximizer"
+    repository_visibility: NOT_VERIFIED
+    workstream: SSMS-SX_ARCHITECTURE_HARNESS
+    work_type: GOVERNANCE
+    run_id: 1
+    run_objective: "Build a reproducible architecture-evaluation harness"
+    cycle_id: 1
+    cycle_status: ACTIVE
+    cycle_turn: 0
+    turns_per_cycle: 9
+    global_turn: 0
+    current_component_id: GOVERNANCE_AMENDMENT
+    current_component_name: "Nine-turn constitutional governance and footer requirement"
+    current_step: "Persist the nine-turn constitutional amendment and canonical footer schema"
+    status: ACTIVE
+
+  cycle_model:
+    type: REPEATING_NINE_COMPONENT_CYCLE
+    ordered_components:
+      - C1_CANDIDATE_SOURCES_AND_PROVENANCE
+      - C2_ISOLATION_LAYER
+      - C3_ARCHITECTURE_ADAPTER
+      - C4_BENCHMARK_RUNNER
+      - C5_SCORING_ENGINE
+      - C6_SBAT_INDEPENDENT_AUDIT
+      - C7_FOUR_VERDICT_PRUNING_LENS
+      - C8_ACCEPTANCE_CONTROLLER
+      - C9_MUTATION_REGISTRY_AND_KNOWLEDGE_ARCHIVE
+    reset_after_turn: 9
+    next_cycle_turn_after_closure: 1
+    closed_cycles_immutable: true
+    carry_forward_unresolved_ids: true
+    run_resets_only_for_new_objective_or_workspace: true
+    cycle_closure_requires_turn_9_acceptance: true
+    cycle_closure_status: NOT_YET_REACHED
+
+  objective:
+    primary: "Develop a runnable, reproducible architecture-evaluation harness"
+    current_turn_objective: "Persist the nine-turn constitutional amendment and canonical footer schema"
+    acceptance_criteria: []
+    acceptance_status: NOT_YET_ASSESSED
+
+  completed: []
+  observations: []
+  hypotheses: []
+  derivations: []
+  empirical_results: []
+  external_evidence: []
+  failed_checks: []
+  counterexamples: []
+  confounders: []
+  alternative_explanations: []
+  falsification_conditions: []
+  unresolved_questions: []
+  blockers: []
+  risks: []
+  decisions: []
+  rejected_candidates: []
+  deferred_candidates: []
+
+  claims:
+    active_claim_id: null
+    claim_ledger_refs: []
+    claims_added_this_turn: []
+    claim_dispositions: []
+    evidence_categories:
+      allowed:
+        - DEFINITION
+        - DERIVATION
+        - OBSERVATION
+        - SIMULATION
+        - EMPIRICAL
+        - EXTERNAL
+      current_turn: []
+    verification_states:
+      source_inspected: false
+      hand_derivation_complete: false
+      code_authored: false
+      code_applied: false
+      compilation_executed: false
+      tests_executed: false
+      independent_reproduction: false
+      empirical_validation: false
+      external_verification: false
+
+  architecture:
+    pipeline:
+      - candidate_sources
+      - provenance_registry
+      - isolation_layer
+      - architecture_adapter
+      - benchmark_runner
+      - scoring_engine
+      - sbat_audit
+      - pruning_lens
+      - acceptance_controller
+      - mutation_registry
+      - knowledge_archive
+    current_component: GOVERNANCE_AMENDMENT
+    component_acceptance: NOT_YET_ASSESSED
+    candidate_ids_touched: []
+    adapter_versions_touched: []
+    benchmark_suite_id: null
+    benchmark_version: null
+    benchmark_comparability: NOT_ASSESSED
+    raw_case_results_present: false
+    sbat_audit_id: null
+    sbat_verdict: NOT_ASSESSED
+    pruning_lens_verdict: NOT_ASSESSED
+    promotion_status: BLOCKED
+    mutation_ids_touched: []
+    rollback_reference: null
+
+  process_improvement:
+    target_budget_fraction: 0.10
+    actual_compute_telemetry: NOT_MEASURED
+    actual_budget_fraction: NOT_MEASURED
+    permitted_sources:
+      - USER_CLAIM_LEDGERS
+      - ARTIFACTS_PRESENT_IN_AUTHORIZED_AI_WORKSPACE_REPOSITORIES
+    source_refs_used: []
+    adaptations_proposed: []
+    adaptations_accepted: []
+    adaptations_rejected: []
+    adaptations_deferred: []
+    regression_risks: []
+    acceptance_tests: []
+    outcome: NOT_ASSESSED
+
+  persistence:
+    target_repository: "zonedeth5/AI_workspace_meta"
+    target_branch: "scientific-claims-ledgers-maximizer"
+    files_created: []
+    files_updated: []
+    files_fetched_back: []
+    originals_modified: false
+    commit_shas: []
+    blob_shas: []
+    readback_status: NOT_RUN
+    content_verification: NOT_RUN
+    repository_write_status: NOT_RUN
+    artifact_hashes: {}
+    prior_versions_preserved: true
+
+  tool_and_environment_status:
+    available_tools_observed: []
+    unavailable_tools_observed: []
+    execution_environment: NOT_INSPECTED
+    language_versions: {}
+    dependency_versions: {}
+    commands_run: []
+    command_exit_codes: {}
+    stdout_refs: []
+    stderr_refs: []
+    limitations: []
+
+  agent_coordination:
+    shared_cycle_model: REPEATING_NINE_COMPONENT_CYCLE
+    shared_cycle_turn: 0
+    active_claims: []
+    ownership_assignments: []
+    duplicate_work_check: NOT_RUN
+    instructions_updated: false
+    schedule_changed: false
+    enabled_states_changed: false
+    background_execution_claimed: false
+
+  artifacts:
+    initialization_loaded: true
+    constitutional_amendment_created: false
+    footer_schema_created: false
+    validator_source_verified: false
+    validator_patch_applied: false
+    tests_executed: false
+    zip_created: false
+    repository_commit_verified: false
+    current_artifact_refs: []
+    missing_artifacts: []
+
+  similar_steps: []
+  causal_query_vectors: []
+  distant_query_vectors: []
+  long_term_research_questions: []
+  unresolved_hypotheses: []
+  continuity_handoff:
+    completed_work_summary: ""
+    preserved_negative_knowledge: []
+    unresolved_work_items: []
+    next_cycle_entry_conditions: []
+    required_inputs: []
+    recovery_instructions: []
+
+  next_turn:
+    run_id: 1
+    cycle_id: 1
+    turn: 1
+    component_id: C1
+    component_name: "Candidate Sources and Provenance"
+    objective: "Inspect actual project artifacts and establish the source/provenance registry baseline; keep validator repair visible as a prerequisite correctness blocker."
+    required_actions: []
+    acceptance_criteria: []
+    dependencies: []
+    blockers: []
+
+  atomic_execution:
+    execution_mode: STATELESS_POINTER_GOVERNED
+    base_instructions_read_first: true
+    base_read_order:
+      - research/ssms-sx/governance/SSMS_SX_NINE_TURN_CONSTITUTIONAL_AMENDMENT_v1.md
+      - research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v2.yaml
+      - research/ssms-sx/governance/SSMS_SX_STATELESS_TURN_EXECUTION_CONTRACT_v1.md
+      - research/ssms-sx/state/CURRENT_STATE_INDEX_v1.yaml
+      - active_pointer
+      - task_document
+      - enumerated_required_inputs
+    active_pointer_id: SSMS-SX-PTR-R001-C001-T001-C1-003
+    active_pointer_path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
+    active_pointer_commit: 5291297ac18944d96121d0efdb886f69fdd944a7
+    active_task_id: SSMS-SX-C0001-T01-C1-RECOVERY-GATE-v1
+    active_task_path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
+    active_task_commit: 6f744301a15e52a4043c40bf087fa552514f3a8a
+    next_pointer_id: null
+    next_task_setup_status: PREPARED_WAITING_FOR_USER_INPUT
+    next_turn_must_assume_no_conversation_history: true
+    handoff_verification:
+      base_docs_read: true
+      state_index_readback: true
+      pointer_readback: true
+      task_readback: true
+      task_sha256: NOT_COMPUTED
+      required_inputs_verified: PARTIAL
+      handoff_ready: false
+    pointer_history: []
+    environment_bootstrap:
+      required_at_start_of_every_turn: true
+      environment_state: NOT_REBUILT_FROM_TASK_INPUTS
+      candidate_code_execution_permitted: false
+      dependencies_installation: NOT_AUTHORIZED
+    state_index_update_required_before_close: true
+
+  footer_compliance:
+    required_every_turn: true
+    required_in_chat: true
+    required_as_final_response_content: true
+    all_schema_fields_present: true
+    omissions_permitted: false
+    stale_footer_permitted: false
+    repository_copy_substitutes_for_chat_output: false
+    current_turn_compliance: PENDING
