@@ -20,11 +20,11 @@ base_read_order:
   - path: research/ssms-sx/governance/SSMS_SX_STATELESS_TURN_EXECUTION_CONTRACT_v1.md
     ref: 22f03a4ac18dd009d4598090a05330a5461defb8
   - path: research/ssms-sx/state/CURRENT_STATE_INDEX_v1.yaml
-    ref: bd742cd956ecbb6dd475cccb0aa50d1796da7af8
+    ref: branch_head_at_bootstrap
   - path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
     ref: SELF_REFERENCE_RESOLVED_BY_STATE_INDEX
   - path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
-    ref: aeecdb0b87b8ea3dfcaf79af617422f0ca33d186
+    ref: 6f744301a15e52a4043c40bf087fa552514f3a8a
 required_inputs:
   - id: SOURCE_REGISTER
     path: research/ssms-sx/provenance/CANDIDATE_SOURCE_REGISTER_CYCLE_0001_TURN_01.md
