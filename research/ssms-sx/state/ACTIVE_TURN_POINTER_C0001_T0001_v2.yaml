@@ -16,17 +16,17 @@ base_read_order:
   - path: research/ssms-sx/governance/SSMS_SX_NINE_TURN_CONSTITUTIONAL_AMENDMENT_v1.md
     ref: 9e2fcb8dfc8738142f11328f068932df2a892481
   - path: research/ssms-sx/governance/YAML_STATE_PERSISTENCE_FOOTER_SCHEMA_v2.yaml
-    ref: 368b210063526dd59ea88f8c799f25c96059cf88
+    ref: e69ef4fd8c2fa71e9ff51a0a904c67a1bb8df005
   - path: research/ssms-sx/governance/SSMS_SX_ATOMIC_POINTER_GOVERNANCE_AMENDMENT_v1.md
-    ref: 3b64c0ec6d58949e4c83815fef5fe6cf9a50b4d3
+    ref: a011a247c063ef4ef7b300d2d0299b3ae3ba82d9
   - path: research/ssms-sx/governance/SSMS_SX_STATELESS_TURN_EXECUTION_CONTRACT_v1.md
     ref: 501753da6bfd8d482ea586bd13cd04e056240320
   - path: research/ssms-sx/state/CURRENT_STATE_INDEX_v1.yaml
     ref: branch_head_at_bootstrap
   - path: research/ssms-sx/state/ACTIVE_TURN_POINTER_C0001_T0001_v2.yaml
     ref: SELF_REFERENCE_RESOLVED_BY_STATE_INDEX
-  - path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v1.md
-    ref: 6f744301a15e52a4043c40bf087fa552514f3a8a
+  - path: research/ssms-sx/tasks/CYCLE_0001_TURN_01_C1_RECOVERY_GATE_TASK_v2.md
+    ref: 40c71777ffdbcf5ef13dc9429df4d51d24cc6578
 required_inputs:
   - id: SOURCE_REGISTER
     path: research/ssms-sx/provenance/CANDIDATE_SOURCE_REGISTER_CYCLE_0001_TURN_01.md
